@@ -1,0 +1,2 @@
+# Armazenamento em memória
+eventos = []
