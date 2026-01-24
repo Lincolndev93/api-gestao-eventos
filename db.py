@@ -1,2 +1,3 @@
-# Armazenamento em memória
-eventos = []
+from flask_sqlalchemy import SQLAlchemy
+
+db = SQLAlchemy()
